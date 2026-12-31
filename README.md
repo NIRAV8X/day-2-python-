@@ -1,26 +1,241 @@
-# day-2-python-# 
-🐍 Python Strings – Basics and String Functions
+# 🐍 Python Learning Journey
 
-Welcome to my Python learning journey! 🚀
+Welcome to my Python Learning Journey! 🚀
 
-In this program, I learned the basics of **Python Strings**, including string length, concatenation, indexing, slicing, and built-in string functions.
+I am learning Python from scratch and documenting my daily progress through practical coding examples.
 
-## 📚 Topics Covered
-
-1. String Length (`len()`)
-2. String Concatenation (`+`)
-3. String Indexing
-4. String Slicing
-5. Negative Indexing
-6. String Functions
-7. User Input
-8. Counting Characters (`count()`)
+This repository contains my Day 1 and Day 2 Python programs, concepts, and practice exercises.
 
 ---
 
-## 1. String Length – `len()`
+# 📅 Day 1 – Python Operators & Type Conversion
 
-The `len()` function returns the total number of characters in a string, including spaces.
+## 📚 Topics Covered
+
+- Arithmetic Operators
+- Relational Operators
+- Assignment Operators
+- Logical Operators
+- Type Conversion
+- User Input
+- Basic Mathematical Calculations
+
+### 1. Arithmetic Operators
+
+Arithmetic operators are used to perform mathematical calculations.
+
+| Operator | Meaning | Example |
+|---|---|---|
+| `+` | Addition | 5 + 2 = 7 |
+| `-` | Subtraction | 5 - 2 = 3 |
+| `*` | Multiplication | 5 * 2 = 10 |
+| `/` | Division | 5 / 2 = 2.5 |
+| `%` | Modulus | 5 % 2 = 1 |
+| `**` | Exponentiation | 5 ** 2 = 25 |
+
+**Code:**
+
+```python
+a = 5
+b = 2
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a % b)
+print(a ** b)
+```
+
+**Output:**
+
+```text
+7
+3
+10
+2.5
+1
+25
+```
+
+### 2. Relational Operators
+
+Relational operators compare two values and return `True` or `False`.
+
+| Operator | Meaning |
+|---|---|
+| `==` | Equal to |
+| `!=` | Not equal to |
+| `>` | Greater than |
+| `<` | Less than |
+| `>=` | Greater than or equal to |
+| `<=` | Less than or equal to |
+
+**Code:**
+
+```python
+a = 50
+b = 20
+
+print(a == b)
+print(a != b)
+print(a >= b)
+print(a > b)
+print(a <= b)
+print(a < b)
+```
+
+**Output:**
+
+```text
+False
+True
+True
+True
+False
+False
+```
+
+### 3. Assignment Operators
+
+Assignment operators are used to assign or update values in variables.
+
+```python
+num = 10
+
+num **= 5
+
+print("num:", num)
+```
+
+**Output:**
+
+```text
+num: 100000
+```
+
+### 4. Logical Operators
+
+Logical operators are used to combine or reverse conditions.
+
+| Operator | Meaning |
+|---|---|
+| `and` | True if both conditions are True |
+| `or` | True if at least one condition is True |
+| `not` | Reverses the result |
+
+**Code:**
+
+```python
+a = 50
+b = 30
+
+print(not False)
+print(not (a > b))
+
+val1 = False
+val2 = False
+
+print("and operator:", val1 and val2)
+
+print("or operator:", (a == b) or (a > b))
+```
+
+**Output:**
+
+```text
+True
+False
+and operator: False
+or operator: True
+```
+
+### 5. Type Conversion
+
+Type conversion means changing one data type into another.
+
+Common functions:
+
+- `int()` – Converts a value to an integer.
+- `float()` – Converts a value to a float.
+- `str()` – Converts a value to a string.
+
+**Code:**
+
+```python
+a = float("5")
+b = 4.25
+
+print(type(a))
+print(type(b))
+
+print(a + b)
+```
+
+**Output:**
+
+```text
+<class 'float'>
+<class 'float'>
+9.25
+```
+
+### 6. Taking User Input
+
+The `input()` function takes input from the user. Type conversion helps us store input as integers or floats.
+
+```python
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+marks = float(input("Enter your marks: "))
+
+print("Welcome", name)
+print("Your age is", age)
+print("Your marks are", marks)
+```
+
+### 7. Addition of Two Numbers
+
+```python
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+
+print("Sum =", x + y)
+```
+
+### 8. Area of a Square
+
+```python
+side = int(input("Enter side of square: "))
+
+area = side * side
+
+print("Area of square =", area)
+```
+
+**Formula:**
+
+Area = Side × Side
+
+---
+
+# 📅 Day 2 – Python Strings
+
+## 📚 Topics Covered
+
+- String Creation
+- String Length (`len()`)
+- String Concatenation
+- String Indexing
+- String Slicing
+- Negative Indexing
+- String Functions
+- User Input
+- Counting Characters
+
+### 1. String Length – `len()`
+
+The `len()` function returns the total number of characters in a string.
 
 ```python
 str1 = "nirav"
@@ -33,14 +248,15 @@ print(len2)
 ```
 
 **Output:**
+
 ```text
 5
 5
 ```
 
-## 2. String Concatenation
+### 2. String Concatenation
 
-Concatenation means joining two or more strings using the `+` operator.
+Concatenation means joining two strings using the `+` operator.
 
 ```python
 str1 = "nirav"
@@ -53,31 +269,33 @@ print(len(final_str))
 ```
 
 **Output:**
+
 ```text
 nirav gavit
 11
 ```
 
-## 3. String Indexing
+### 3. String Indexing
 
 Indexing is used to access individual characters from a string.
 
 Python indexing starts from `0`.
 
 ```python
-str = "nirav gavit"
+my_string = "nirav gavit"
 
-print(str[2])
-print(str[3:5])
+print(my_string[2])
+print(my_string[3:5])
 ```
 
 **Output:**
+
 ```text
 r
 av
 ```
 
-## 4. String Slicing
+### 4. String Slicing
 
 Slicing is used to extract a specific part of a string.
 
@@ -86,80 +304,79 @@ Syntax: `string[start:end]`
 The ending index is not included.
 
 ```python
-str = "nirav gavit"
+my_string = "nirav gavit"
 
-print(str[-3:-1])
-print(str[-5:])
+print(my_string[-3:-1])
+print(my_string[-5:])
 ```
 
 **Output:**
+
 ```text
 vi
 gavit
 ```
 
-## 5. String Functions
+### 5. String Functions
 
-### a) endswith()
+**a) endswith()**
 
-Checks whether a string ends with a particular word or character. Returns `True` or `False`.
-
-```python
-str = "i am learning python from nirav gavit"
-
-print(str.endswith("vit"))
-```
-
-**Output:**
-```text
-True
-```
-
-### b) capitalize()
-
-Converts the first character of a string to uppercase and the remaining characters to lowercase.
+Checks whether a string ends with specific text.
 
 ```python
-str = "I am learning python from nirav gavit"
+my_string = "i am learning python from nirav gavit"
 
-print(str.capitalize())
-print(str)
+print(my_string.endswith("vit"))
 ```
 
-**Output:**
-```text
-I am learning python from nirav gavit
-I am learning python from nirav gavit
-```
+Output: `True`
 
-### c) replace()
+**b) capitalize()**
 
-Replaces a particular character or word with another.
+Converts the first character to uppercase and the remaining characters to lowercase.
 
 ```python
-str = "i am learning python from nirav gavit"
+my_string = "I am learning python from nirav gavit"
 
-print(str.replace("n", "x"))
+print(my_string.capitalize())
+print(my_string)
 ```
 
-### d) find()
+**c) replace()**
 
-Returns the starting index of a specified word or character. Returns `-1` if it is not found.
+Replaces a character or word with another.
 
 ```python
-str = "i am learning python from nirav gavit"
+my_string = "i am learning python from nirav gavit"
 
-print(str.find("python"))
+print(my_string.replace("n", "x"))
 ```
 
-**Output:**
-```text
-13
+**d) find()**
+
+Returns the starting index of a particular word or character.
+
+```python
+my_string = "i am learning python from nirav gavit"
+
+print(my_string.find("python"))
 ```
 
-## 6. Taking User Input
+Output: `13`
 
-The `input()` function takes information from the user.
+**e) count()**
+
+Counts how many times a particular character or word appears.
+
+```python
+my_string = "hi, $i am nirav $gavit $99.99"
+
+print(my_string.count("$"))
+```
+
+Output: `3`
+
+### 6. Taking User Input
 
 ```python
 name = input("Enter your name: ")
@@ -167,52 +384,58 @@ name = input("Enter your name: ")
 print("Length of your name is:", len(name))
 ```
 
-**Example Output:**
+---
+
+# 📊 Learning Progress
+
+| Day | Topics | Status |
+|---|---|---|
+| Day 1 | Operators & Type Conversion | ✅ Completed |
+| Day 2 | Strings & String Functions | ✅ Completed |
+| Day 3 | Conditional Statements | 🔜 Upcoming |
+
+# 🛠️ Technologies Used
+
+- Python 3
+- Visual Studio Code
+- Windows 11
+- Git & GitHub
+
+# 📂 Repository Structure
+
 ```text
-Enter your name: Nirav
-Length of your name is: 5
+Python-Learning-Journey/
+│
+├── README.md
+│
+├── Day-01/
+│   └── operators.py
+│
+├── Day-02/
+│   └── strings.py
+│
+└── Day-03/
+    └── conditional_statements.py
 ```
 
-## 7. Counting Characters – `count()`
+# 🎯 My Goal
 
-The `count()` function counts how many times a particular character or word appears in a string.
+My goal is to become a skilled software developer by:
 
-```python
-str = "hi, $i am nirav $gavit $99.99"
-
-print(str.count("$"))
-```
-
-**Output:**
-```text
-3
-```
+- Learning Python step by step.
+- Practising coding every day.
+- Building real-world projects.
+- Improving problem-solving skills.
+- Learning Data Structures and Algorithms (DSA).
 
 ---
 
-## 🧠 What I Learned
+## 💻 My Coding Journey
 
-- How to create and store strings.
-- How to calculate string length.
-- How to join two strings.
-- How to access characters using indexing.
-- How to extract text using slicing.
-- How to use built-in Python string functions.
-- How to accept input from users.
-- How to count specific characters.
+**Day by day. Code by code. Getting better every day!**
 
-## 🛠️ Technologies Used
+⭐ If you find this repository useful, feel free to explore it.
 
-- **Language:** Python
-- **Editor:** VS Code
-- **Platform:** Windows 11
-
-## 🎯 Learning Goal
-
-I am learning Python step by step to improve my programming skills, understand Data Structures and Algorithms (DSA), and become a better software developer.
-
----
-
-⭐ **This is part of my daily Python learning journey. More programs coming soon!**
+#Python #PythonLearning #CodingJourney #100DaysOfCode #BeginnerProgrammer
 
 #Python #PythonBasics #PythonStrings #LearningPython #CodingJourney
